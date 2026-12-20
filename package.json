@@ -1,0 +1,33 @@
+{
+  "name": "nota-website",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build && node licenses.mjs",
+    "preview": "vite preview",
+    "test:browser": "pnpm build && playwright test"
+  },
+  "dependencies": {
+    "vue": "^3.5.0",
+    "@lucide/vue": "^1.92.0",
+    "fflate": "^0.8.4",
+    "@notakit/audio": "https://github.com/NotaProjects/NotaKit/releases/download/v0.1.4/notakit-audio-0.1.4.tgz",
+    "@notakit/core": "https://github.com/NotaProjects/NotaKit/releases/download/v0.1.4/notakit-core-0.1.4.tgz",
+    "@notakit/formats": "https://github.com/NotaProjects/NotaKit/releases/download/v0.1.4/notakit-formats-0.1.4.tgz",
+    "@notakit/vue": "https://github.com/NotaProjects/NotaKit/releases/download/v0.1.4/notakit-vue-0.1.4.tgz"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.0.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "saxes": "^6.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vue-tsc": "^3.2.0",
+    "@notakit/editor": "https://github.com/NotaProjects/NotaKit/releases/download/v0.1.4/notakit-editor-0.1.4.tgz"
+  },
+  "version": "0.1.0"
+}
