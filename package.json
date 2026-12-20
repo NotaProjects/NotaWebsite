@@ -29,5 +29,5 @@
     "vue-tsc": "^3.2.0",
     "@notakit/editor": "https://github.com/NotaProjects/NotaKit/releases/download/v0.1.4/notakit-editor-0.1.4.tgz"
   },
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
